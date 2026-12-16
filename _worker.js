@@ -11,7 +11,7 @@
 const CONFIG = {
   DOMAIN: "mileymusic.space",
   SITE_NAME: "MileyMusic",
-  DIRECT_SMARTLINK_URL: "https://www.profitablecpmrate.com/your-smartlink-id",
+  DIRECT_SMARTLINK_URL: "https://www.profitablecpmrate.com/https://uplcm.com/4/12508332",
   ADSENSE_CLIENT_ID: "ca-pub-XXXXXXXXXXXXXXXX",
   ADSENSE_SLOT_HEADER: "1234567890",
   ADSENSE_SLOT_FOOTER: "0987654321",
